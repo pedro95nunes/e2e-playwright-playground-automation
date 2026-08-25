@@ -1,0 +1,22 @@
+{
+  "name": "e2e-playwright-playground-automation",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/pedro95nunes/e2e-playwright-playground-automation#readme",
+  "bugs": {
+    "url": "https://github.com/pedro95nunes/e2e-playwright-playground-automation/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pedro95nunes/e2e-playwright-playground-automation.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {},
+  "devDependencies": {
+    "@playwright/test": "^1.62.0",
+    "@types/node": "^26.2.0"
+  }
+}
